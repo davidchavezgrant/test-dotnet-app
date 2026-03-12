@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "Program.cs", "use": "@vercel/dotnet" }
+  ]
+}

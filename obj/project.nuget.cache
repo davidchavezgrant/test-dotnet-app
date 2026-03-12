@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "e3MapByht/c=",
+  "success": true,
+  "projectFilePath": "/Users/davidgrant/Code/test-dotnet-app/test-dotnet-app.csproj",
+  "expectedPackageFiles": [
+    "/Users/davidgrant/.nuget/packages/microsoft.net.illink.tasks/9.0.6/microsoft.net.illink.tasks.9.0.6.nupkg.sha512",
+    "/Users/davidgrant/.nuget/packages/microsoft.netcore.app.runtime.linux-x64/9.0.6/microsoft.netcore.app.runtime.linux-x64.9.0.6.nupkg.sha512",
+    "/Users/davidgrant/.nuget/packages/microsoft.aspnetcore.app.runtime.linux-x64/9.0.6/microsoft.aspnetcore.app.runtime.linux-x64.9.0.6.nupkg.sha512",
+    "/Users/davidgrant/.nuget/packages/microsoft.netcore.app.host.linux-x64/9.0.6/microsoft.netcore.app.host.linux-x64.9.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}

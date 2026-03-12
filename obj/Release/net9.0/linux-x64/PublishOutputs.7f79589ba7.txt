@@ -1,0 +1,3 @@
+/var/folders/td/hkdk1jg972j4hbqp1lk478vc0000gn/T/164db715/vercel.json
+/var/folders/td/hkdk1jg972j4hbqp1lk478vc0000gn/T/164db715/test-dotnet-app.pdb
+/var/folders/td/hkdk1jg972j4hbqp1lk478vc0000gn/T/164db715/test-dotnet-app
