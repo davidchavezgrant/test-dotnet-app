@@ -1,0 +1,8 @@
+bin/
+obj/
+.env*.local
+.vercel/output/
+.vercel/cache/
+.vercel/builders/
+.vercel/README.txt
+firebase-debug.log
